@@ -10,7 +10,7 @@ This repository is designed to grow with minimal maintenance: each new project i
 
 | Category | Project | Key Skills & Tools | Status |
 | :--- | :--- | :--- | :--- |
-| Phishing Analysis | [Phishing Email Investigation](./phishing-email-investigation/) | Email header analysis, SPF/DMARC, OSINT, attachment triage, malware analysis, Thunderbird, Cisco Talos Intelligence, Linux CLI, `sha256sum`, dmarcian, VirusTotal | Completed - 2 case studies |
+| Phishing Analysis | [Phishing Email Investigation](./phishing-email-investigation/) | Email header analysis, SPF/DMARC, OSINT, Phishing Kit Triage, Thunderbird, Cisco Talos Intelligence, Linux CLI, `sha256sum`, dmarcian, VirusTotal | Completed - 2 case studies |
 
 ## Repository Structure
 
