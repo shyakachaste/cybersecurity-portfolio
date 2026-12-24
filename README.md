@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-A collection of my hands-on projects, investigations, and documentation as a cybersecurity analyst.
+A collection of my hands-on projects, investigations, and documentation as a security analyst.
 
 This repository is designed to grow with minimal maintenance: each new project is added once to the **Portfolio Projects** table below. Detailed project and case-study documentation remains in that project's folder.
 
